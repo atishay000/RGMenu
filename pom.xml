@@ -1,0 +1,25 @@
+HEROXSAHII<project xmlns="http://apache.org"
+         xmlns:xsi="http://w3.org"
+         xsi:schemaLocation="http://apache.org http://apache.org">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.rgmenu</groupId>
+    <artifactId>RGMenu</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.nukkit-mot</groupId>
+            <artifactId>nukkit-mot</artifactId>
+            <version>1.26.70-R1</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+</project>

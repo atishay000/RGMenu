@@ -1,0 +1,6 @@
+name: RGMenu
+main: com.rgmenu.Main
+version: 1.0.0
+api: ["1.0.0"]
+author: KrikCraft
+description: GamePE style /rg UI menu
